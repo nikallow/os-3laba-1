@@ -1,0 +1,13 @@
+CMakeLists.txt
+   22  add_library(impl1 SHARED src/impl1.c)
+   26  target_link_libraries(program1 PRIVATE impl1)
+
+src/program2.c
+   13      if (dlclose(handle) != 0) {
+   22      void *symbol = dlsym(handle, name);
+   35      void *handle = dlopen(path, RTLD_NOW | RTLD_LOCAL);
+   41      void *prime_count = load_symbol(handle, "PrimeCount");
+   42      void *sort = load_symbol(handle, "Sort");
+   64      if (!open_library(paths[current], &library)) {
+   74          if (!open_library(paths[next], &replacement)) {
+   78          if (!close_library(library.handle)) {

@@ -1,0 +1,5 @@
+src/determinant.c
+  132          for (size_t index = 1; index < count; index++) {
+  133              int code = pthread_create(&threads[created], NULL, worker_run, &workers[index]);
+  145              worker_run(&workers[0]);
+  149              int code = pthread_join(threads[index], NULL);

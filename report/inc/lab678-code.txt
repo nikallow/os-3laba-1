@@ -1,0 +1,11 @@
+src/controller_process.c
+   18      char *const args[] = {"./worker", id, controller->directory, parent, NULL};
+   19      const int error = posix_spawn(&node->pid, args[0], NULL, NULL, args, environ);
+
+src/transport.c
+   50      const int result = type == ZMQ_ROUTER ? zmq_bind(socket, endpoint) : zmq_connect(socket, endpoint);
+   63      void *const dealer = open_socket(context, ZMQ_DEALER, directory, id);
+   64      Message hello = {.target_id = id, .op = HELLO};
+   66      if (dealer && verify && (!exchange(dealer, &hello, LINK_TIMEOUT) || hello.status != OK)) {
+   74      return zmq_send(socket, message, sizeof(*message), ZMQ_DONTWAIT) >= 0;
+  151              sent = send_message(socket, message);

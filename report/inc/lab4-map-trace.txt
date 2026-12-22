@@ -1,0 +1,5 @@
+report/inc/strace.txt
+   39  521095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba4>, "/tmp/laba4-aWMtmn", O_RDWR|O_CREAT|O_EXCL, 0600) = 3</tmp/laba4-aWMtmn>
+   41  521095 ftruncate(3</tmp/laba4-aWMtmn>(deleted), 4176) = 0
+   42  521095 mmap(NULL, 4176, PROT_READ|PROT_WRITE, MAP_SHARED, 3</tmp/laba4-aWMtmn>(deleted), 0) = 0x7f743c287000
+   86  521129 mmap(NULL, 4176, PROT_READ|PROT_WRITE, MAP_SHARED, 3</tmp/laba4-aWMtmn>(deleted), 0) = 0x7f0c2fb59000

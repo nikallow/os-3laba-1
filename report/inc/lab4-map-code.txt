@@ -1,0 +1,13 @@
+src/parent.c
+   55      char path[] = "/tmp/laba4-XXXXXX";
+   56      int fd = mkstemp(path);
+   68      if (ftruncate(fd, (off_t)sizeof(struct SharedChannel)) == -1) {
+   78      struct SharedChannel *channel = mmap(NULL, sizeof(*channel), PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
+   84      if (sem_init(&channel->request, 1, 0) == -1) {
+   90      if (sem_init(&channel->response, 1, 0) == -1) {
+  113      if (munmap(channel, sizeof(*channel)) == -1) {
+
+src/child.c
+   91      int fd = (int)value;
+   92      struct SharedChannel *channel = mmap(NULL, sizeof(*channel), PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
+  261      if (munmap(channel, sizeof(*channel)) == -1) {

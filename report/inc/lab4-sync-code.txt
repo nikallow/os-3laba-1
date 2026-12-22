@@ -1,0 +1,16 @@
+src/parent.c
+  148              result = sem_timedwait(&channel->response, &deadline);
+  193          memcpy(channel->data, data, length);
+  196      channel->length = length;
+  197      channel->type = type;
+  199      if (sem_post(&channel->request) == -1) {
+  205      return wait_for_reply(channel, child, expected);
+
+src/child.c
+   18          ssize_t result = write(fd, data + written, size - written);
+  111      channel->reply = reply;
+  112      return sem_post(&channel->response);
+  121              result = sem_wait(&channel->request);
+  149          memcpy(*line + *length, channel->data, part);
+  208          if (write_all(output_fd, output, (size_t)output_length) == -1) {
+  213          if (send_reply(channel, REPLY_OK) == -1) {

@@ -1,0 +1,7 @@
+report/inc/strace.txt
+   34  110201 pipe2([3<pipe:[4014953]>, 4<pipe:[4014953]>], 0) = 0
+   36  110201 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f9d26825a10) = 110204
+   47  110204 dup2(3<pipe:[4014953]>, 0</dev/pts/1<char 136:1>> <unfinished ...>
+   49  110204 <... dup2 resumed>)              = 0<pipe:[4014953]>
+   54  110204 execve("/home/nikallow/Code/1-mai/3-os/laba2/build/child", ["child", "res.txt"], 0x7fff1911f118 /* 87 vars */ <unfinished ...>
+   57  110204 <... execve resumed>)            = 0

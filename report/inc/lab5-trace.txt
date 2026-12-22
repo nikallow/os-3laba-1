@@ -1,0 +1,10 @@
+report/inc/program1.strace
+   15  853095 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "/home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so", O_RDONLY|O_CLOEXEC) = 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>
+   19  853095 mmap(0x7f38649ca000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, 0x1000) = 0x7f38649ca000
+
+report/inc/program2.strace
+   32  853279 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "./libimpl1.so", O_RDONLY|O_CLOEXEC) = 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>
+   36  853279 mmap(NULL, 12312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl1.so>, 0) = 0x7f1684fac000
+   47  853279 openat(AT_FDCWD</home/nikallow/Code/1-mai/3-os/laba5/build/debug>, "./libimpl2.so", O_RDONLY|O_CLOEXEC) = 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl2.so>
+   51  853279 mmap(NULL, 12328, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/nikallow/Code/1-mai/3-os/laba5/build/debug/libimpl2.so>, 0) = 0x7f1684fa8000
+   56  853279 munmap(0x7f1684fac000, 12312)    = 0

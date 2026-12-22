@@ -1,0 +1,6 @@
+report/inc/strace-3x3.txt
+   39  508983 mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fd4cb07d000
+   42  508983 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fd4cb87dce8, parent_tid=0x7fd4cb87d990, exit_signal=0, stack=0x7fd4cb07d000, stack_size=0x7fff80, tls=0x7fd4cb87d6c0} => {parent_tid=[508984]}, 88) = 508984
+   47  508983 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fd4cb07cce8, parent_tid=0x7fd4cb07c990, exit_signal=0, stack=0x7fd4ca87c000, stack_size=0x7fff80, tls=0x7fd4cb07c6c0} => {parent_tid=[508985]}, 88) = 508985
+   49  508983 futex(0x7fd4cb87dce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+   68  508983 <... futex resumed>)             = 0

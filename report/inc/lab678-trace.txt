@@ -1,0 +1,11 @@
+report/inc/controller.strace
+  259  1097617 14:32:43.957449 clone3({flags=CLONE_VM|CLONE_VFORK|CLONE_CLEAR_SIGHAND, exit_signal=SIGCHLD, stack=0x7f2487073000, stack_size=0x9000}, 88 <unfinished ...>
+  262  1097618 14:32:43.957672 execve("./worker", ["./worker", "9", "/tmp/os-lab-BatEOY", "1097617"], 0x7ffee5f79a28 /* 88 vars */ <unfinished ...>
+  263  1097617 14:32:43.957817 <... clone3 resumed>) = 1097618 <0.000345>
+  266  1097618 14:32:43.957949 <... execve resumed>) = 0 <0.000248>
+  505  1097620 14:32:43.963410 connect(9<UNIX-STREAM:[6848196]>, {sa_family=AF_UNIX, sun_path="/tmp/os-lab-BatEOY/node-9.sock"}, 32 <unfinished ...>
+  507  1097620 14:32:43.963491 <... connect resumed>) = -1 ENOENT (No such file or directory) <0.000027>
+  877  1097620 14:32:44.147671 connect(9<UNIX-STREAM:[6848197]>, {sa_family=AF_UNIX, sun_path="/tmp/os-lab-BatEOY/node-9.sock"}, 32) = 0 <0.000041>
+ 1156  1097620 14:32:44.154408 sendto(9<UNIX-STREAM:[6848197->6854110]>, "\0(\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\t\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 42, 0, NULL, 0 <unfinished ...>
+ 1158  1097620 14:32:44.154472 <... sendto resumed>) = 42 <0.000035>
+ 1205  1097622 14:32:44.156008 sendto(10<UNIX-STREAM:[6854110->6848197,"/tmp/os-lab-BatEOY/node-9.sock"]>, "\0(\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\t\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 42, 0, NULL, 0) = 42 <0.000015>

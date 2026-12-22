@@ -1,0 +1,10 @@
+report/inc/strace.txt
+   94  521129 futex(0x7f0c2fb59000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+   96  521095 futex(0x7f743c287000, FUTEX_WAKE, 1) = 1
+   97  521129 <... futex resumed>)             = 0
+   98  521095 futex(0x7f743c287020, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1795081293, tv_nsec=428459186}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+  101  521129 write(3</home/nikallow/Code/1-mai/3-os/laba4/res.txt>, "6\n", 2) = 2
+  102  521129 futex(0x7f0c2fb59020, FUTEX_WAKE, 1) = 1
+  103  521095 <... futex resumed>)             = 0
+  128  521129 munmap(0x7f0c2fb59000, 4176)     = 0
+  134  521095 munmap(0x7f743c287000, 4176)     = 0

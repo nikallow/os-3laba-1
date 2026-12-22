@@ -1,0 +1,5 @@
+src/parent.c
+   51      if (pipe(pipe_fd) == -1) {
+   57      pid_t child_pid = fork();
+   73              if (dup2(pipe_fd[0], STDIN_FILENO) == -1) {
+   83          execl(CHILD_PATH, "child", filename, (char *) NULL);
